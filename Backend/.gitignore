@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+
+# VS Code settings
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Git files
+*.log
+
+# Testing & build
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+dist/
+build/
+*.egg-info/
+
+# Cache files and project-specific
+.eva/
+.cache/
+*.db
+*.sqlite3
+
+# Others (if you use tools like celery, coverage, mypy, etc.)
+celerybeat-schedule
+.coverage
+.mypy_cache/
